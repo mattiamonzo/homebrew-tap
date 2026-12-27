@@ -12,12 +12,6 @@ cask "pixelbudsbar" do
 
   app "PixelBudsBar.app"
 
-  postflight_steps do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "/Applications/PixelBudsBar.app"],
-                   sudo: false
-  end
-
   zap trash: [
     "~/Library/Preferences/com.mattiamonzo.PixelBudsBar.plist",
     "~/Library/Caches/com.mattiamonzo.PixelBudsBar",
