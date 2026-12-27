@@ -8,7 +8,7 @@ cask "pixelbudsbar" do
   homepage "https://github.com/mattiamonzo/PixelBudsBar-macOS"
 
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "PixelBudsBar.app"
 
