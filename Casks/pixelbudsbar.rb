@@ -1,6 +1,6 @@
 cask "pixelbudsbar" do
   version "1.2.0"
-  sha256 "$SHA256"
+  sha256 "d8d65ea5b189f500d93ac5bebd223e59e174929a9a2747a60611249cabce3b6c"
 
   url "https://github.com/mattiamonzo/PixelBudsBar-macOS/releases/download/v#{version}/PixelBudsBar.dmg"
   name "PixelBudsBar"
@@ -12,7 +12,7 @@ cask "pixelbudsbar" do
 
   app "PixelBudsBar.app"
 
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-cr", "#{appdir}/PixelBudsBar.app"],
                    sudo: false
