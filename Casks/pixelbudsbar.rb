@@ -14,7 +14,7 @@ cask "pixelbudsbar" do
 
   postflight_steps do
     system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/PixelBudsBar.app"],
+                   args: ["-cr", "/Applications/PixelBudsBar.app"],
                    sudo: false
   end
 
